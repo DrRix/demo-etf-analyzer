@@ -1,0 +1,19 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+# Defines both dark and light themes so Streamlit surfaces the theme switcher in the menu
+[theme.dark]
+primaryColor = "#42a5f5"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#1a1d24"
+textColor = "#e6e6e6"
+
+[theme.light]
+primaryColor = "#42a5f5"

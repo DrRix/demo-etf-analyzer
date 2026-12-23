@@ -1,0 +1,63 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+service_account*.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda/
+
+# Testing & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+tests/
+
+# Local data / logs / scratch exports
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+#launcher
+run_app.bat
+
