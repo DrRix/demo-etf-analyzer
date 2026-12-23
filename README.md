@@ -52,4 +52,5 @@ tests/
 - **Currency Alignment**: Non-USD constituent series are converted to USD via Yahoo Finance FX pairs so international constituent returns align with USD-traded ETFs.
 
 ### General Notes
-Please treat this as a fun app that is fully vibe-coded. Have with it, play with it but don't expect or base ANYTHING on it. It's just a demo!
+Please treat this as a fun app that is fully vibe-coded. Have fun with it, play with it but don't expect or base ANYTHING on it. It's just a demo!
+
